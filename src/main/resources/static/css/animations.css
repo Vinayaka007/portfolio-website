@@ -1,0 +1,12 @@
+.animate-on-scroll,
+.animate-immediate {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+}
+
+.animate-on-scroll.visible,
+.animate-immediate.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

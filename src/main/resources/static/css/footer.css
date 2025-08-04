@@ -1,0 +1,40 @@
+.footer {
+  background-color: #1f2a30;
+  color: #fff;
+  padding: 3rem 0;
+}
+
+.footer-link {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #fbbf24;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: #1f2a30;
+  border-radius: 50%;
+  color: #fbbf24;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  background-color: #fbbf24;
+  color: #031119;
+  transform: translateY(-3px);
+}
+
+/* For LeetCode icon */
+.social-icons a[aria-label="LeetCode"] i {
+  font-size: 18px;
+}

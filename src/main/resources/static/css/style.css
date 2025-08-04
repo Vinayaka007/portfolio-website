@@ -1,0 +1,389 @@
+:root {
+  --primary-bg: #031119;
+  --secondary-bg: #1f2a30;
+  --accent-color: #fbbf24;
+  --text-color: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --font-family: system-ui, -apple-system, sans-serif;
+  --heading-weight: 700;
+  --section-padding: 3rem;
+}
+
+html {
+  background-color: var(--primary-bg) !important;
+}
+
+body {
+  background-color: var(--primary-bg) !important;
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: var(--font-family);
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--secondary-bg) !important;
+  transition: all 0.3s ease;
+}
+
+.nav-link {
+  color: var(--text-color) !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.text-warning {
+  color: var(--accent-color) !important;
+}
+
+/* Buttons */
+.btn-warning {
+  background-color: var(--accent-color);
+  border: none;
+  color: white !important;
+  border-radius: 50px;
+}
+
+.btn-warning:hover {
+  opacity: 0.9;
+}
+
+/* Badge Box */
+.badge-box {
+  background-color: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Text Helper */
+.text-light-50 {
+  color: var(--text-secondary);
+}
+
+/* Page Sections */
+.page-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.page-section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Section Divider */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(251, 191, 36, 0.5),
+    transparent
+  );
+  margin: 40px auto;
+  width: 80%;
+  opacity: 1;
+  transition: opacity 0.8s ease;
+}
+
+.section-divider.visible {
+  opacity: 1;
+}
+
+/* Animation Delays */
+.animate-delay-1 {
+  animation-delay: 0.2s !important;
+}
+.animate-delay-2 {
+  animation-delay: 0.4s !important;
+}
+.animate-delay-3 {
+  animation-delay: 0.6s !important;
+}
+.animate-delay-4 {
+  animation-delay: 0.8s !important;
+}
+
+/* Card Hover */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(251, 191, 36, 0.2);
+}
+
+/* Input Focus */
+.form-control:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 0.25rem rgba(251, 191, 36, 0.25);
+}
+
+/* Tech Icon Wrapper */
+.tech-icon-wrapper {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border-radius: 15px;
+  padding: 15px;
+  background-color: rgba(255, 255, 255, 0.02);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 140px;
+  text-align: center;
+}
+
+.tech-icon-wrapper:hover {
+  transform: scale(1.15) rotate3d(1, 1, 0, 10deg);
+  box-shadow: 0 10px 25px rgba(251, 191, 36, 0.6);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Tech Icon Image */
+.tech-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.tech-icon:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+/* Tech Icon Label Text */
+.tech-icon-wrapper p {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+/* Signature Style */
+.signature {
+  font-family: 'Parisienne', cursive;
+  font-size: 3.2rem;
+  font-weight: 400;
+  color: var(--accent-color);
+  text-shadow: 1px 1px 3px rgba(251, 191, 36, 0.3);
+  letter-spacing: 1px;
+  transform: rotate(-5deg);
+  display: inline-block;
+  margin: 0;
+  padding-bottom: 15px;
+  position: relative;
+  line-height: 1.1;
+}
+
+.signature::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(251, 191, 36, 0.7) 10%,
+    transparent 25%,
+    rgba(251, 191, 36, 0.9) 45%,
+    rgba(251, 191, 36, 0.3) 60%,
+    transparent 80%
+  );
+  transform: skewX(-15deg);
+}
+
+/* Copyright */
+.copyright {
+  margin-top: 20px;
+  margin-left: -8rem;
+}
+
+#home {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.02) 0px,
+    rgba(255, 255, 255, 0.05) 1px,
+    transparent 1px,
+    transparent 10px
+  );
+  background-color: #031119; /* Your existing dark color */
+  background-blend-mode: overlay;
+  background-size: cover;
+  background-repeat: repeat;
+}
+
+/* Add these to your existing CSS */
+
+/* CONTACT FORM STYLES */
+#contact {
+  padding: 5rem 0;
+  position: relative;
+}
+
+#contact .container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.contact-title {
+  color: var(--accent-color);
+  font-weight: var(--heading-weight);
+  margin-bottom: 0.5rem;
+}
+
+.contact-subtitle {
+  color: var(--text-secondary);
+}
+
+#contact form {
+  background-color: rgba(255, 255, 255, 0.02);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#contact .form-group {
+  margin-bottom: 1.5rem;
+}
+
+#contact .form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--text-color);
+}
+
+#contact .form-control {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: var(--secondary-bg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+#contact .form-control:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.2);
+}
+
+#contact .btn-submit {
+  background-color: var(--accent-color);
+  color: #1e293b;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+#contact .btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3);
+}
+
+/* Alert Styles */
+.contact-alert {
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.alert-success {
+  background-color: rgba(74, 222, 128, 0.2);
+  color: #4ade80;
+  border-left: 4px solid #4ade80;
+}
+
+.alert-error {
+  background-color: rgba(248, 113, 113, 0.2);
+  color: #f87171;
+  border-left: 4px solid #f87171;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #contact form {
+    padding: 1.5rem;
+  }
+}
+
+.alert-success-custom {
+    background-color: #1e3a1e;
+    color: #bbf7d0;
+    border-left: 5px solid #22c55e;
+    border-radius: 8px;
+    padding: 15px;
+}
+.alert-error-custom {
+    background-color: #3a1e1e;
+    color: #fecaca;
+    border-left: 5px solid #ef4444;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+body {
+    background-color: #031119;
+    color: #e2e8f0;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.text-light-50 {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.alert-success-custom {
+    background-color: #1e3a1e;
+    color: #bbf7d0;
+    border-left: 5px solid #22c55e;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.alert-error-custom {
+    background-color: #3a1e1e;
+    color: #fecaca;
+    border-left: 5px solid #ef4444;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+#typed-text::after {
+  content: "|";
+  animation: blink 0.8s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+
